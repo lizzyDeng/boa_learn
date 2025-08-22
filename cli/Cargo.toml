@@ -1,0 +1,20 @@
+[package]
+name = "boa-learn-cli"
+keywords = ["javascript", "compiler", "js", "cli"]
+categories = ["command-line-utilities"]
+default-run = "boa"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+clap = { workspace = true, features = ["derive"] }
+color-eyre = { workspace = true }
+
+
+[[bin]]
+name = "boa"
+path = "src/main.rs"
+
+[lints]
+workspace = true
